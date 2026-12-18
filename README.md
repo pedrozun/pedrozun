@@ -16,9 +16,10 @@ Desenvolvedor full stack no Rio de Janeiro. São 13 anos de TI, do suporte e da 
 
 Os repositórios desses sistemas são privados.
 
-## Projeto pessoal
+## Projetos pessoais e open source
 
 - [nubrafasari.com.br](https://nubrafasari.com.br): site de fotografia e audiovisual em React, TypeScript, Tailwind CSS 4, Supabase e Cloudflare.
+- [rustyfiles](https://github.com/gelenmedya/rustyfiles): contribuição open source ao gerenciador de arquivos em Rust para Windows/macOS — PR #2248 mergeado corrigindo o menu de contexto do botão Iniciar (janela popup própria, navegação por teclado, validado com 4.600+ testes do projeto).
 
 ## Tecnologias
 
@@ -31,6 +32,7 @@ Os repositórios desses sistemas são privados.
   <img src="https://img.shields.io/badge/Express-000000?logo=express&style=for-the-badge&logoColor=white" height="30" alt="Express" />
   <img src="https://img.shields.io/badge/Socket.io-010101?logo=socketdotio&style=for-the-badge&logoColor=white" height="30" alt="Socket.io" />
   <img src="https://img.shields.io/badge/.NET_(C%23_e_VB.NET)-512BD4?logo=dotnet&style=for-the-badge&logoColor=white" height="30" alt=".NET (C# e VB.NET)" />
+  <img src="https://img.shields.io/badge/Rust-000000?logo=rust&style=for-the-badge&logoColor=white" height="30" alt="Rust" />
   <img src="https://img.shields.io/badge/ASP.NET-5C2D91?logo=dotnet&style=for-the-badge&logoColor=white" height="30" alt="ASP.NET" />
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&style=for-the-badge&logoColor=white" height="30" alt="Python" />
   <img src="assets/sql-server.svg" height="30" alt="SQL Server" />
